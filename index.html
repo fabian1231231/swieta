@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Kartka Świąteczna</title>
+<style>
+    body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        background: linear-gradient(135deg, #d7263d, #821131);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        color: #fff;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        padding: 40px 60px;
+        text-align: center;
+        box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+        animation: fadeIn 1.2s ease;
+    }
+
+    h1 {
+        font-size: 42px;
+        margin-bottom: 10px;
+    }
+
+    .tree {
+        font-size: 70px;
+        margin: 10px 0;
+    }
+
+    p {
+        font-size: 22px;
+        line-height: 1.5;
+        margin-top: 20px;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <div class="tree">🎄</div>
+    <h1>Wesołych Świąt!</h1>
+    <p>
+        Niech te Święta przyniosą Ci<br>
+        dużo radości, ciepła i spokoju.<br>
+        Niech spełnią się Twoje marzenia,<br>
+        a Nowy Rok będzie pełen sukcesów!
+    </p>
+</div>
+
+</body>
+</html>
